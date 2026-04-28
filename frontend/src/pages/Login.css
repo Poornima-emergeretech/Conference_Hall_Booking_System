@@ -1,0 +1,193 @@
+/* Login.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.main-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* LEFT SIDE */
+
+
+
+.left-panel {
+  width: 60%;
+  position: relative;
+}
+
+.left-panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+.overlay-content {
+  position: absolute;
+  top: 50%;
+  left: 60px;
+  transform: translateY(-50%);
+  text-align: left;
+  max-width: 480px;
+  z-index: 2;
+}
+
+/* 3. Strong Heading */
+.overlay-content h1 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 18px;
+  color: white !important;
+  text-shadow: 0 6px 18px rgba(0,0,0,0.65);
+}
+
+/* 4. Better Paragraph */
+.overlay-content p {
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+  max-width: 420px;
+  color: white !important;
+  text-shadow: 0 3px 12px rgba(0,0,0,0.55);
+}
+
+/* 5. Better Features */
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.features span {
+  color: white !important;
+  font-size: 17px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.55);
+}
+
+/* RIGHT SIDE */
+
+.right-panel {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  padding-right: 20px;
+}
+
+
+.login-card {
+  width: 400px;
+  padding: 42px 35px;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.82);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 25px 55px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+
+.login-card:hover {
+  transform: translateY(-4px);
+}
+
+.logo-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#2563eb,#1d4ed8);
+  color: white;
+  font-size: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+  box-shadow: 0 10px 20px rgba(37,99,235,0.25);
+}
+
+.login-card h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.sub-text {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 15px 16px;
+  margin-bottom: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  transition: all .2s ease;
+}
+
+.login-card input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.login-card button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.login-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(37,99,235,0.25);
+}
+
+.bottom-text {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+  .left-panel {
+    display: none;
+  }
+
+  .right-panel {
+    width: 100%;
+  }
+}
+
+.login-card input::placeholder {
+  color: #9ca3af;
+}
